@@ -1,36 +1,146 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ManuTrack - Industrial Manufacturing Frontend
+
+A comprehensive React/Next.js frontend application for manufacturing and industrial management.
+
+## Features
+
+- **Dashboard**: Overview of production, equipment, and inventory metrics
+- **Inventory Management**: Track raw materials and components with low stock alerts
+- **Production Management**: Monitor production lines and manufacturing jobs
+- **Equipment Management**: Track equipment health and maintenance schedules
+- **Orders Management**: Manage customer orders and order tracking
+- **Analytics & Reports**: Comprehensive performance metrics and insights
+- **User Management**: Control access and permissions
+- **Settings**: Configure system preferences and security
+
+## Tech Stack
+
+- **Framework**: Next.js 14+ with App Router
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **UI Components**: Custom React components
+- **Icons**: Lucide React
+
+## Project Structure
+
+```
+src/
+├── app/
+│   ├── dashboard/       # Main dashboard page
+│   ├── inventory/       # Inventory management
+│   ├── production/      # Production tracking
+│   ├── equipment/       # Equipment monitoring
+│   ├── orders/          # Order management
+│   ├── analytics/       # Reports and analytics
+│   ├── users/           # User management
+│   ├── settings/        # System settings
+│   ├── layout.tsx       # Root layout with sidebar
+│   └── page.tsx         # Home (redirects to dashboard)
+├── components/
+│   ├── layout/
+│   │   ├── Sidebar.tsx  # Navigation sidebar
+│   │   └── Header.tsx   # Top header
+│   └── ui/
+│       └── index.tsx    # Reusable UI components
+└── globals.css          # Global styles
+```
 
 ## Getting Started
 
-First, run the development server:
+### Installation
+
+```bash
+npm install
+```
+
+### Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the application.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+```
 
-## Learn More
+### Production
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Available Pages
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `/dashboard` - Main dashboard with KPIs and overview
+- `/inventory` - Inventory management and tracking
+- `/production` - Production line monitoring and job tracking
+- `/equipment` - Equipment status and maintenance
+- `/orders` - Customer order management
+- `/analytics` - Detailed analytics and reports
+- `/users` - User and role management
+- `/settings` - System configuration and preferences
 
-## Deploy on Vercel
+## Key Components
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Layout Components
+- **Sidebar**: Navigation menu with active route highlighting
+- **Header**: Search bar and user actions
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### UI Components
+- **Card**: Container for content sections
+- **StatCard**: Display statistics with trends
+- **Table**: Responsive data table
+- **Button**: Multi-variant button component
+- **Badge**: Status indicators with variants
+
+## Navigation
+
+The application features an intuitive sidebar navigation that shows active routes. All pages are organized by functional area for easy access.
+
+## Customization
+
+### Adding New Pages
+
+1. Create a new folder under `src/app/[page-name]/`
+2. Add `page.tsx` file
+3. Update sidebar menu in `src/components/layout/Sidebar.tsx`
+
+### Styling
+
+- Global styles: `src/app/globals.css`
+- Tailwind CSS configuration: `tailwind.config.ts`
+- Component-level styling: Inline Tailwind classes
+
+## API Integration
+
+The current implementation uses mock data. To integrate with a backend:
+
+1. Create API service files in `src/services/`
+2. Replace mock data with API calls
+3. Add state management (Redux, Context API, or Zustand)
+
+## Browser Support
+
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+
+## Performance Tips
+
+- Images are optimized using Next.js Image component
+- Code splitting is automatic with App Router
+- CSS is minified in production builds
+
+## License
+
+This project is built for manufacturing and industrial clients.
+
+## Support
+
+For issues or questions, please refer to the [Next.js documentation](https://nextjs.org/docs) or create an issue in the repository.
+
